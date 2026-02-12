@@ -1,1 +1,3 @@
 i have fixed the file .
+changed the orange mode 
+bugs are not there .
